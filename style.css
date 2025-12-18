@@ -1,0 +1,136 @@
+
+/* ===== Global Reset ===== */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* ===== Navbar ===== */
+.navbar img {
+    width: 50px;
+    height: auto;
+    margin-right: 10px;
+}
+
+/* ===== About & Services Section ===== */
+.container.bg-light .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    margin: 10px;
+}
+
+/* ===== Experience Section ===== */
+.container.bg-info {
+    flex-wrap: wrap;
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.container.bg-info h1 {
+    font-size: 2rem;
+}
+
+/* ===== Gallery Section ===== */
+.container.bg-primary {
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 15px;
+}
+
+.container.bg-primary img {
+    width: 100%;
+    max-width: 250px;
+}
+
+/* ===== Footer ===== */
+footer a {
+    text-decoration: none;
+}
+
+footer iframe {
+    width: 100%;
+    height: 100%;
+}
+
+/* ===========================
+   Mobile Responsive (≤576px)
+=========================== */
+@media (max-width: 576px) {
+
+    .navbar-brand {
+        font-size: 18px;
+    }
+
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .card {
+        width: 100% !important;
+    }
+
+    .container.bg-info h1 {
+        font-size: 1.5rem;
+    }
+
+    .container.bg-primary img {
+        max-width: 100%;
+    }
+
+    footer .text-center {
+        font-size: 14px;
+    }
+}
+
+/* ===========================
+   Tablet Responsive (≤768px)
+=========================== */
+@media (max-width: 768px) {
+
+    .card {
+        width: 45% !important;
+    }
+
+    .container.bg-primary img {
+        max-width: 200px;
+    }
+}
+
+/* ===========================
+   Laptop & Desktop (≥992px)
+=========================== */
+@media (min-width: 992px) {
+
+    .card {
+        width: 18rem;
+    }
+}
+
+
+.gallery-box {
+    height: 220px;              /* সব image same height */
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.gallery-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;          /* image stretch হবে না */
+    transition: 0.4s ease;
+}
+
+.gallery-box:hover img {
+    transform: scale(1.08);
+}
